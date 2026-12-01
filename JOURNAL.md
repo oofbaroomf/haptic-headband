@@ -53,13 +53,13 @@ time spent: about 2 hrs
 
 ### 7 october 2026: drawings
 
-worked through the shape with aarush's drawings. much easier to discuss where things go when we can actually see it.
+worked through the shape with drawings. much easier to discuss where things go when we can actually see it.
 
 electronics at the back keeps the front less crowded, but then the back gets heavy. can't just stick a box there and hope the strap holds it nicely.
 
-![side and three-quarter sketches by aarush](cad/drawings/aarush-side.png)
+![side and three-quarter sketches](cad/drawings/aarush-side.png)
 
-![front sketch by aarush](cad/drawings/aarush-front.png)
+![front sketch](cad/drawings/aarush-front.png)
 
 early concepts btw, so the sensors and mounting aren't exactly the same as the later design.
 
